@@ -18,3 +18,12 @@ app.description=Welcome to ${app.name}
 Are we getting benefit from this ? its not because still the property file is there inside the jar so if we want to change the values we need to change the property and re-deploy the application.
 
 ### Accessing external properties in Spring boot
+
+run the application using jar with the below 
+GitHub\spring-boot-config\target>java -jar spring-boot-config-0.0.1-SNAPSHOT.jar
+
+create the application.properties file in same location as jar and run above command then the values have taken from the external application.
+
+we can use command line arguments to pass external properties values like below 
+GitHub\spring-boot-config\target>java -jar spring-boot-config-0.0.1-SNAPSHOT.jar --my.greeting="hello from command"
+
