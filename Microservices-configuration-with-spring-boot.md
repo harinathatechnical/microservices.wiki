@@ -30,3 +30,34 @@ we can use command line arguments to pass external properties values like below
 GitHub\spring-boot-config\target>java -jar spring-boot-config-0.0.1-SNAPSHOT.jar --my.greeting="hello from command"
 
 # @Value
+
+When the property is not found then it give the following error while starting nested exception is java.lang.IllegalArgumentException: Could not resolve placeholder 'my.greeting' in value "${my.greeting}"
+
+we can use below one to pass default value if not exist
+
+@Value("${my.greeting: default value}")
+    private String greetingMessage;
+
+@Value("Some static text")
+    private String staticText;
+
+we use above to pass some static text
+
+application.properties contains as `my.list.values=one,two,three`
+
+@Value("${my.list.values}")
+    private List<String> listValues;
+
+The above one when read the data from ${my.list.values} it is ',' separated values so it convert to list
+
+key and value pairs logic as below 
+
+application.properties has 
+
+dbValues={connectionString:'http://___' , userName:'foo', password:'pass'}
+
+@Value("#{${dbValues}}") 
+    private Map<String,String> dbValues;
+
+After '#' is a spring expression evaluation language (SPEL) 
+ 
