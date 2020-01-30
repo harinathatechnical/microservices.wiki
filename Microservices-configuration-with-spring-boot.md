@@ -35,11 +35,11 @@ When the property is not found then it give the following error while starting n
 
 we can use below one to pass default value if not exist
 
-@Value("${my.greeting: default value}")
+    @Value("${my.greeting: default value}")
 
     private String greetingMessage;
 
-@Value("Some static text")
+    @Value("Some static text")
 
     private String staticText;
 
@@ -47,7 +47,7 @@ we use above to pass some static text
 
 application.properties contains as `my.list.values=one,two,three`
 
-@Value("${my.list.values}")
+    @Value("${my.list.values}")
 
     private List<String> listValues;
 
@@ -59,7 +59,7 @@ application.properties has
 
 dbValues={connectionString:'http://___' , userName:'foo', password:'pass'}
 
-@Value("#{${dbValues}}") 
+    @Value("#{${dbValues}}") 
 
     private Map<String,String> dbValues;
 
