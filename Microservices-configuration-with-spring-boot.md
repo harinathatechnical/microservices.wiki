@@ -12,8 +12,8 @@ Start the above project and start the service check the following link http://lo
 
 Use the following lines in properties file itself ${} will resolve values.
 
-app.name=My app
-app.description=Welcome to ${app.name}
+     app.name=My app
+     app.description=Welcome to ${app.name}
 
 Are we getting benefit from this ? its not because still the property file is there inside the jar so if we want to change the values we need to change the property and re-deploy the application.
 
