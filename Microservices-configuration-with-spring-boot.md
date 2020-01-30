@@ -29,3 +29,4 @@ we can use command line arguments to pass external properties values like below
 
 GitHub\spring-boot-config\target>java -jar spring-boot-config-0.0.1-SNAPSHOT.jar --my.greeting="hello from command"
 
+# @Value
